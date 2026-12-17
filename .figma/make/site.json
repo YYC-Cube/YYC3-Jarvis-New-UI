@@ -1,0 +1,10 @@
+{
+  "description": "Experience a cutting-edge AI assistant interface that utilizes voice, touch, and gesture controls for seamless interaction and real-time data management.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
