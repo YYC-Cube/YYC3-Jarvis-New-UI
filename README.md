@@ -10,7 +10,7 @@
 
 **中文** | [English](#english)
 
-[![CI](https://github.com/YYC-Cube/YYC3-Jarvis-New-UI/actions/workflows/ci.yml/badge.svg)](https://github.com/YYC-Cube/YYC3-Jarvis-New-UI/actions/workflows/ci.yml)
+[![CI](https://github.com/YYC-Cube/YYC3-Jarvis-NewUI/actions/workflows/ci.yml/badge.svg)](https://github.com/YYC-Cube/YYC3-Jarvis-NewUI/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-blue.svg)](LICENSE)
 [![Version](https://img.shields.io/badge/version-0.0.1-green.svg)](package.json)
 [![React](https://img.shields.io/badge/React-18-61dafb?logo=react&logoColor=white)](https://react.dev)
