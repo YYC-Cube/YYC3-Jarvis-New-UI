@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-100%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 JARVIS 风格 AI 助手 HUD 界面：赛博科幻玻璃拟态面板、AI 核心、系统监控、命令控制台、语音条（本地模拟）、扫描与应用网格。基于 React 18 + motion + Vite 6 + Tailwind CSS 4，纯本地运行。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
