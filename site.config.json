@@ -1,10 +1,15 @@
 {
-  "description": "Experience a cutting-edge AI assistant interface that utilizes voice, touch, and gesture controls for seamless interaction and real-time data management.",
+  "description": "融合语音、触控与手势控制的前沿 AI 助手界面体验。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "JARVIS · YYC³ 新界面",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
